@@ -16,7 +16,7 @@ const n = buf.length;
 // Longer words key on length plus their first and last four letters and are
 // confirmed by a full byte compare, so no hash collision can merge words.
 let cap = 1024;
-while (cap < n / 12 && cap < 1048576) cap <<= 1;
+while (cap < n / 10 && cap < 1048576) cap <<= 1;
 let mask = cap - 1;
 let slots = new Int32Array(cap);
 let starts = new Int32Array(cap);
